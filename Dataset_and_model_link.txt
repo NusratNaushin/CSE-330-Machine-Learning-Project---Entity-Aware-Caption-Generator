@@ -1,0 +1,10 @@
+Dataset Link :
+
+https://www.kaggle.com/datasets/adityajn105/flickr8k
+
+
+Pre Trained dog breed classifier link:
+
+
+https://huggingface.co/wesleyacheng/dog-breeds-multiclass-image-classification-with-vit
+
